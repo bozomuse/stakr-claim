@@ -27,6 +27,13 @@
       "demo": false,
       "distributed": "10834849229770882540217",
       "holders": 7
+    },
+    {
+      "id": 4,
+      "file": "epoch-4.json",
+      "demo": false,
+      "distributed": "4457760035084999333469",
+      "holders": 6
     }
   ]
 }
