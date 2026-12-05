@@ -1,0 +1,80 @@
+{
+  "epochId": 6,
+  "priceSource": "STAKR/BNKR 2h TWAP x BNKR/USDC 2h TWAP",
+  "stakrPriceUsd": 7.621974873681946e-08,
+  "bnkrPriceUsd": 0.00017217261865762348,
+  "twap": {
+    "stakr_leg": {
+      "samples": 24,
+      "window_s": 8280,
+      "end_block": 66209325
+    },
+    "bnkr_leg": {
+      "samples": 24,
+      "window_s": 8280,
+      "end_block": 66209325
+    },
+    "stakr_per_bnkr": 0.0004426937879616469,
+    "bnkr_per_usdc": 0.00017217261865762348
+  },
+  "holdersEvaluated": 309,
+  "distributorBalance": "87442565506264366982805",
+  "totalReserved": "38317107369825735179272",
+  "sweptEpochs": [
+    1
+  ],
+  "root": "cf924eabe4dea26db232125693d445d160a9e4502952b69da6850b8d6601770b",
+  "totalAllocated": "29312967500358045763522",
+  "kyleRetention": {
+    "kyleRetention": "80/20",
+    "kyleWallet": "0xda641d4ff3a5ea3c8b5265db8701622a68998903",
+    "kyleShareWei": "24765613295100732550014",
+    "kyleRetainedWei": "19812490636080586040011",
+    "kyleLeafToBankrWalletWei": "4953122659020146510003",
+    "kyleLeafHolder": "0xbd771A0071CA2833604257eEF6d2de5d676d33e1"
+  },
+  "claims": {
+    "0xbd771A0071CA2833604257eEF6d2de5d676d33e1": {
+      "amount": "4953122659020146510003",
+      "proof": [
+        "1efe8ad3a95e548d08bb9a3049896412cf7fedd34c4bd44542e79493d089fa36",
+        "6b99d46e0c30e34280e96cf6405e0bbcacadad6349c7b573202908e3decf9cd8",
+        "14b785c74a9a71838bf8db02f2aeefc8da91cd22e2fb278ce19786bfaa1ca9a6"
+      ]
+    },
+    "0xCd1aC3eFcAE0dC58163Ee538D666dC363d469802": {
+      "amount": "1178832923251306086257",
+      "proof": [
+        "0f18907d0eb3305c84a066a122164ae6a51f136423949884f8702ecea48eabe4",
+        "6b99d46e0c30e34280e96cf6405e0bbcacadad6349c7b573202908e3decf9cd8",
+        "14b785c74a9a71838bf8db02f2aeefc8da91cd22e2fb278ce19786bfaa1ca9a6"
+      ]
+    },
+    "0x9EB54e77Cfe0355D4ff30208C22823CbeCB6F219": {
+      "amount": "6092609306007562560494",
+      "proof": [
+        "86e079f2354c3684598ddd3ccbf8abcbcd6f0172d1c2015b310debfe8a75a903",
+        "abaa129c169166f3a351f527bf2c116c6145cea8cdda4dad44993a4a17ea7e82",
+        "14b785c74a9a71838bf8db02f2aeefc8da91cd22e2fb278ce19786bfaa1ca9a6"
+      ]
+    },
+    "0x424505516B81F63fD609920176957C0F9eFDCC2d": {
+      "amount": "3342257770502497329257",
+      "proof": [
+        "635aa67f2c5c2ea0fc8662600b9a0a2ec5db37a0b280bc8f2bd5a417059203ef",
+        "abaa129c169166f3a351f527bf2c116c6145cea8cdda4dad44993a4a17ea7e82",
+        "14b785c74a9a71838bf8db02f2aeefc8da91cd22e2fb278ce19786bfaa1ca9a6"
+      ]
+    },
+    "0xD6Dab4691EE54FD06b3E834c90b78ff5cb633ee8": {
+      "amount": "13746144841576533277511",
+      "proof": [
+        "fdb3042bcf9b02bb6268753037ba95890f0a3131d6f9cd7c2a3f10d13d2c9fb1",
+        "530a3979589473ccd186380bcb7ebc7a2c52550a062166cb868972a586323b1f",
+        "ef36c2f3da45a6b2e88afb9e8f7cc0e3ee720492f9350db839586760993ed9a3"
+      ]
+    }
+  },
+  "demo": false,
+  "published": "2026-12-05T01:00:46.559046+00:00"
+}
